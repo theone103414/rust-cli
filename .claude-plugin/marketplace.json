@@ -1,0 +1,14 @@
+{
+  "name": "rust-cli",
+  "owner": {
+    "name": "theone103414"
+  },
+  "plugins": [
+    {
+      "name": "token-saver",
+      "source": "./",
+      "description": "Reduce unnecessary Claude Code context use with focused repository exploration.",
+      "version": "1.0.0"
+    }
+  ]
+}

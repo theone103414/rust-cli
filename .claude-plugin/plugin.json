@@ -1,0 +1,8 @@
+{
+  "name": "token-saver",
+  "description": "Reduce unnecessary Claude Code context use with focused repository exploration.",
+  "version": "1.0.0",
+  "author": {
+    "name": "theone103414"
+  }
+}
